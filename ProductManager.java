@@ -10,8 +10,12 @@ package com.mycompany.midtermexamkatyayanitrivedi;
  */
 public class ProductManager {
     
+    
     public static void main (String[] args){
         System.out.println("Product managerment class ");
     }
-    
+    //this method calculates the discouted price based on given percentages 
+    public static double calculateDiscount(double price , double discountpercent){
+        return price - (price* discountpercent/100);
+    }
 }
